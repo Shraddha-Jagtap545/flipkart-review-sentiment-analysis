@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.855,
+  "macro_f1": 0.808,
+  "negative_f1": 0.712,
+  "positive_f1": 0.903,
+  "majority_class_baseline": 0.781,
+  "train_size": 5773,
+  "test_size": 1444
+}
